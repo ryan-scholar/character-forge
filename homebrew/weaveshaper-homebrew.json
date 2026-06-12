@@ -1,0 +1,106 @@
+{
+ "classes": [
+  {
+   "name": "Weaveshaper (Reborn)",
+   "die": 8,
+   "saves": [
+    "dex",
+    "int"
+   ],
+   "caster": "none",
+   "armor": "None (arcane infusions instead)",
+   "weapons": "Simple & Martial weapons, Weaver's Tools",
+   "skills": {
+    "n": 2,
+    "list": [
+     "Acrobatics",
+     "Arcana",
+     "Athletics",
+     "Deception",
+     "Insight",
+     "Sleight of Hand"
+    ]
+   },
+   "gear": "Scholar's or explorer's pack, weaver's tools \u2014 threadblade is summoned, not carried",
+   "sub": {
+    "name": "Satinsin Couturier",
+    "lvl": 2,
+    "d": "Weaveshapers of this guild are devout and meditative, seeking communion with the divine through understanding of the arcane. Your meditations focus on the arts of transmutation, for to change the world is to express divinity, and the art of"
+   },
+   "feats": [
+    [
+     1,
+     "Threadblade"
+    ],
+    [
+     1,
+     "Infusion"
+    ],
+    [
+     1,
+     "Arcane Pattern"
+    ],
+    [
+     2,
+     "Weaveshaper Guild (subclass)"
+    ],
+    [
+     3,
+     "Renaissance Regular"
+    ],
+    [
+     4,
+     "ASI or Feat"
+    ],
+    [
+     5,
+     "Extra Attack"
+    ],
+    [
+     6,
+     "Razor Thread"
+    ],
+    [
+     7,
+     "Arcane Discretion"
+    ],
+    [
+     8,
+     "ASI or Feat"
+    ],
+    [
+     9,
+     "Shuttle Step"
+    ],
+    [
+     11,
+     "Fraying Blade"
+    ],
+    [
+     12,
+     "ASI or Feat"
+    ],
+    [
+     13,
+     "Cunning Recovery"
+    ],
+    [
+     15,
+     "Ribbon Shears"
+    ],
+    [
+     16,
+     "ASI or Feat"
+    ],
+    [
+     19,
+     "ASI or Feat"
+    ],
+    [
+     20,
+     "Perfect Patterns"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "classes": [
+  {
+   "name": "Dragon Knight",
+   "die": 10,
+   "saves": [
+    "con",
+    "cha"
+   ],
+   "caster": "none",
+   "armor": "Light Armor, Medium Armor, Heavy Armor, Shields",
+   "weapons": "Simple weapons, Martial weapons",
+   "skills": {
+    "n": 2,
+    "list": [
+     "Arcana",
+     "Athletics",
+     "Deception",
+     "Intimidation",
+     "Perception",
+     "Persuasion"
+    ]
+   },
+   "gear": "See source XML for starting equipment",
+   "sub": {
+    "name": "Rider Practice",
+    "lvl": 3,
+    "d": "The bond between a dragon knight and their dragon is strong, but those of the Rider Practice take that even further. They seek to live and to die beside their dragon, a sentiment shared by the dragon itself."
+   },
+   "feats": [
+    [
+     1,
+     "Covenant\u2019s Bond"
+    ],
+    [
+     1,
+     "Dragon Covenant"
+    ],
+    [
+     2,
+     "Dragon's Fury"
+    ],
+    [
+     2,
+     "Fighting Style"
+    ],
+    [
+     3,
+     "Dragon Knight Practice"
+    ],
+    [
+     3,
+     "Eye for Detail"
+    ],
+    [
+     4,
+     "ASI or Feat"
+    ],
+    [
+     5,
+     "Coordinated Assault"
+    ],
+    [
+     5,
+     "Draconic Growth"
+    ],
+    [
+     5,
+     "Rending Strikes"
+    ],
+    [
+     6,
+     "Breath Weapon"
+    ],
+    [
+     9,
+     "Draconic Advancement"
+    ],
+    [
+     11,
+     "Draconic Nature"
+    ],
+    [
+     13,
+     "Titanic Roar"
+    ],
+    [
+     14,
+     "Legacy of the Dragon"
+    ],
+    [
+     17,
+     "Ancient Resistance"
+    ],
+    [
+     20,
+     "Fulfilled Covenant"
+    ]
+   ]
+  },
+  {
+   "name": "Hermeticist",
+   "die": 6,
+   "saves": [
+    "con",
+    "int"
+   ],
+   "caster": "none",
+   "armor": "Light Armor, Medium Armor, Heavy Armor, Shields",
+   "weapons": "Simple weapons, Martial weapons",
+   "skills": {
+    "n": 2,
+    "list": [
+     "Acrobatics",
+     "Arcana",
+     "Athletics",
+     "History",
+     "Insight"
+    ]
+   },
+   "gear": "See source XML for starting equipment",
+   "sub": {
+    "name": "Hermetic Tradition (see source)",
+    "lvl": 3,
+    "d": "Rework uses the original class's traditions \u2014 consult the source XML."
+   },
+   "feats": [
+    [
+     1,
+     "Hermetic Magic"
+    ],
+    [
+     4,
+     "ASI or Feat"
+    ],
+    [
+     6,
+     "Air (Flared)"
+    ],
+    [
+     6,
+     "Earth (Flared)"
+    ],
+    [
+     6,
+     "Fire (Flared)"
+    ],
+    [
+     6,
+     "Life (Flared)"
+    ],
+    [
+     6,
+     "Mind (Flared)"
+    ],
+    [
+     6,
+     "Water (Flared)"
+    ]
+   ]
+  },
+  {
+   "name": "Monk (Xelial Variant)",
+   "die": 10,
+   "saves": [
+    "str",
+    "dex"
+   ],
+   "caster": "none",
+   "armor": "None",
+   "weapons": "Simple weapons",
+   "skills": {
+    "n": 2,
+    "list": [
+     "Athletics",
+     "Arcana"
+    ]
+   },
+   "gear": "See source XML for starting equipment",
+   "sub": {
+    "name": "Way of the Open Hand",
+    "lvl": 3,
+    "d": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and pract"
+   },
+   "feats": [
+    [
+     1,
+     "Martial Arts"
+    ],
+    [
+     1,
+     "Unarmored Defense"
+    ],
+    [
+     2,
+     "Ki"
+    ],
+    [
+     2,
+     "Unarmored Movement"
+    ],
+    [
+     3,
+     "Deflect Missiles"
+    ],
+    [
+     3,
+     "Monastic Tradition"
+    ],
+    [
+     4,
+     "ASI or Feat"
+    ],
+    [
+     4,
+     "Slow Fall"
+    ],
+    [
+     5,
+     "Extra Attack"
+    ],
+    [
+     5,
+     "Stunning Strike"
+    ],
+    [
+     6,
+     "Ki-Empowered Strikes"
+    ],
+    [
+     7,
+     "Evasion"
+    ],
+    [
+     7,
+     "Stillness of Mind"
+    ],
+    [
+     10,
+     "Purity of Body"
+    ],
+    [
+     13,
+     "Tongue of the Sun and Moon"
+    ],
+    [
+     14,
+     "Diamond Soul"
+    ],
+    [
+     15,
+     "Timeless Body"
+    ],
+    [
+     18,
+     "Empty Body"
+    ],
+    [
+     20,
+     "Perfect Self"
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer (Xelial Variant)",
+   "die": 6,
+   "saves": [
+    "con",
+    "cha"
+   ],
+   "caster": "none",
+   "armor": "None",
+   "weapons": "Simple weapons",
+   "skills": {
+    "n": 2,
+    "list": [
+     "Athletics",
+     "Arcana"
+    ]
+   },
+   "gear": "See source XML for starting equipment",
+   "sub": {
+    "name": "Draconic Bloodline",
+    "lvl": 3,
+    "d": "Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bar"
+   },
+   "feats": [
+    [
+     1,
+     "Sorcerous Origin"
+    ],
+    [
+     1,
+     "Spellcasting"
+    ],
+    [
+     2,
+     "Font of Magic"
+    ],
+    [
+     3,
+     "Metamagic"
+    ],
+    [
+     4,
+     "ASI or Feat"
+    ],
+    [
+     20,
+     "Sorcerous Restoration"
+    ]
+   ]
+  }
+ ],
+ "species": [
+  {
+   "name": "Shandari",
+   "speed": 30,
+   "size": "Medium",
+   "traits": [
+    "Celestial Resistance \u2014 You have resistance to necrotic damage and radiant damage..",
+    "Magic Resistance \u2014 You have advantage on saving throws against spells..",
+    "Weaving \u2014 You learn a cantrip.",
+    "Shandari Ancestry \u2014 choose a lineage (Dragonborn, Dwarf, Elf, Gnome, etc.); see source XML"
+   ]
+  },
+  {
+   "name": "Vis Homunculus",
+   "speed": 30,
+   "size": "Medium",
+   "traits": [
+    "Natural Liar \u2014 Homunculi live through lying about their origins.",
+    "Living Construct \u2014 You are a living construct.",
+    "Arcane Origins \u2014 You receive different features depending on the form of vis used in your creation..",
+    "Animal Infusion \u2014 You form is imbued with the power of Animal.",
+    "Aquam Infusion \u2014 You form is imbued with the power of Aquam.",
+    "Auram Infusion \u2014 You form is imbued with the power of Auram."
+   ]
+  }
+ ],
+ "subclasses": [
+  {
+   "class": "Fighter",
+   "name": "Champion Reborn",
+   "lvl": 3,
+   "d": "The champion is a fighter who is fueled by competition, gracefully maneuvering throughout the battlefield with ever-increasing and empowering confidence. Those who cooperate with one will find themselves motivated, prote"
+  },
+  {
+   "class": "Warlock",
+   "name": "The Elder Tempest",
+   "lvl": 3,
+   "d": "You\u2019ve made a pact with an ancient power known as the Elder Tempest. Terrifying storms manifest in the body of the elder tempest."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Character Forge",
+  "short_name": "Forge",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#15121a",
+  "theme_color": "#d4a843",
+  "icons": []
+}
